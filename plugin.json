@@ -1,0 +1,72 @@
+{
+  "id": "smb-library",
+  "name": "Локальная медиатека SMB",
+  "version": "0.1.8",
+  "description": "Локальная медиатека с обложками, тегами, иерархией папок (совместимая панель) и потоковым воспроизведением с NAS.",
+  "kind": "rust",
+  "main": "smb-library",
+  "arch": "arm64",
+  "api": 2,
+  "category": "media",
+  "icon": "music",
+  "provides": [
+    "music"
+  ],
+  "permissions": [
+    "music.pcm"
+  ],
+  "min_core": "0.11.3",
+  "reboot_on_update": false,
+  "settings": [
+    {
+      "key": "smb_uri",
+      "label": "Путь к медиатеке SMB",
+      "type": "text",
+      "hint": "Например smb://storage.example.test/Music. После обновления пустое поле сохраняет прежний путь; логин и пароль вводятся отдельно.",
+      "default": ""
+    },
+    {
+      "key": "username",
+      "label": "SMB-пользователь",
+      "type": "text",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "password",
+      "label": "SMB-пароль",
+      "type": "password",
+      "required": true,
+      "default": ""
+    },
+    {
+      "key": "grouping_mode",
+      "label": "Группировка медиатеки",
+      "type": "select",
+      "options": [
+        "По тегам (с алиасами)",
+        "По папкам"
+      ],
+      "default": "По тегам (с алиасами)",
+      "hint": "По папкам: Artist/Album/CD — без разделения альбомов по тегам и гостевым исполнителям. Имена треков, исходные теги и кеш не меняются."
+    }
+  ],
+  "actions": [
+    {
+      "id": "test",
+      "label": "Проверить подключение"
+    },
+    {
+      "id": "scan",
+      "label": "Сканировать медиатеку"
+    },
+    {
+      "id": "status",
+      "label": "Ход сканирования / статус"
+    },
+    {
+      "id": "cancel",
+      "label": "Остановить сканирование"
+    }
+  ]
+}

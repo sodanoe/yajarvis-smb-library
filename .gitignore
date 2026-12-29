@@ -1,0 +1,10 @@
+/target/
+/dist/
+/proof/
+/fixtures/
+*.pyc
+__pycache__/
+.env
+*.log
+library.json
+settings.json

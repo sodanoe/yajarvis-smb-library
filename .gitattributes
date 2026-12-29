@@ -1,0 +1,3 @@
+# Preserve upstream license and copyright documents byte-for-byte, including whitespace.
+third-party-licenses/** -text -whitespace
+vendor/** -text -whitespace

@@ -1,0 +1,10 @@
+[package]
+name = "jarvis-plugin-sdk"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+tokio = { version = "1", optional = true, features = ["rt", "net", "time", "sync", "macros", "io-util", "io-std"] }
+[features]
+process = ["dep:tokio"]
