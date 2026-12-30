@@ -20,23 +20,22 @@ export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$bin/aarch64-linux-android23-c
 rustup target list --installed | grep -qx aarch64-linux-android || rustup target add aarch64-linux-android
 cargo build --locked --release --target aarch64-linux-android
 mkdir -p dist
-python3 - "$src" dist/jarvis-plugin-android-arm64.zip <<'PY'
+# Require the expected same-version Linux package, but use the shared explicit
+# packager to avoid inheriting arbitrary ZIP entries or outdated notices.
+python3 - "$src" <<'ZIPCHECK'
 import json, sys, zipfile
-programs = {"smb-library": "target/aarch64-linux-android/release/yajarvis-smb-library"}
-src, out = sys.argv[1:]
-with zipfile.ZipFile(src) as old, zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as new:
-    missing = set(programs) - set(old.namelist())
-    if missing:
-        sys.exit("в исходном пакете нет файлов: %s" % ", ".join(sorted(missing)))
-    for item in old.infolist():
-        data = old.read(item)
-        if item.filename == "plugin.json":
-            manifest = json.loads(data)
-            manifest["arch"] = "android-arm64"
-            data = json.dumps(manifest, ensure_ascii=False, indent=2).encode()
-        elif item.filename in programs:
-            with open(programs[item.filename], "rb") as program:
-                data = program.read()
-        new.writestr(item, data)
-PY
+with zipfile.ZipFile(sys.argv[1]) as z:
+    assert z.testzip() is None, "corrupt input package"
+    old = json.loads(z.read("plugin.json"))
+with open("plugin.json") as f:
+    current = json.load(f)
+assert old["id"] == current["id"] and old["main"] == current["main"]
+assert old["version"] == current["version"] and old["arch"] == "arm64", "same-version Linux ARM64 package required"
+ZIPCHECK
+binary=${CARGO_TARGET_DIR:-target}/aarch64-linux-android/release/yajarvis-smb-library
+# Dynamic Android executables use Bionic's loader, not a Linux interpreter.
+if "$bin/llvm-readelf" --program-headers "$binary" | grep -q 'Requesting program interpreter'; then
+    "$bin/llvm-readelf" --program-headers "$binary" | grep -q 'Requesting program interpreter: /system/bin/linker64'
+fi
+python3 scripts/package.py android-arm64 "$binary" dist/jarvis-plugin-android-arm64.zip
 echo dist/jarvis-plugin-android-arm64.zip

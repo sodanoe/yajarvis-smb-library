@@ -1,5 +1,5 @@
 {
-  "scope": "Cargo resolved packages for both target architectures; build/optional dependencies may be included; Rust runtime notices separate",
+  "scope": "Cargo resolved packages for Linux ARM64/ARMv7 and experimental Android ARM64 targets; build/optional dependencies may be included; Rust runtime notices separate",
   "packages": [
     {
       "name": "adler2",
@@ -9,7 +9,8 @@
       "registry_checksum": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -20,7 +21,8 @@
       "registry_checksum": "1973cfbc1a2daf9cf550e74e1f088c28e7f7d8c1e1418fb6c9dc5184b7e84c99",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -31,7 +33,8 @@
       "registry_checksum": "fc0fc36d7440d015b45468ba08a21e80e056ebbd014c611c6298bb7503e04bd1",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -42,7 +45,8 @@
       "registry_checksum": "7f2b8006a0c83f52b62ba44a97b58bf76fe2f70a329e588f67f89691d93d498f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -53,7 +57,8 @@
       "registry_checksum": "84a22b5d51209f6de83d37a0b33d320acb8da88823e42a94c075140708f032a5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -64,7 +69,8 @@
       "registry_checksum": "3d62b7694a562cdf5a74227903507c56ab2cc8bdd1f781ed5cb4cf9c9f810bfc",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -75,7 +81,8 @@
       "registry_checksum": "47a64a0fd06e123e9e3cf3ad01432af17dcab8185e8023edcf184fe696f9675d",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -86,7 +93,8 @@
       "registry_checksum": "4f8abc12baad266b1c8cec146854c195b5864b4221d4b2ca7296a7ae82d9e451",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -97,7 +105,8 @@
       "registry_checksum": "107d767ae7f210ff0fc54d5c3a5b82d419af40bac5d038cc0a8a85c1c9720d0c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -108,7 +117,8 @@
       "registry_checksum": "fd307490d624467aa6f74b0eabb77633d1f758a7b25f12bceb0b22e08d9726f6",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -119,7 +129,8 @@
       "registry_checksum": "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -130,7 +141,8 @@
       "registry_checksum": "ac07cdecf99051d9a5238b80f35af32cdeba5b336e55d957b318b50137e18da5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -141,7 +153,8 @@
       "registry_checksum": "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -152,7 +165,8 @@
       "registry_checksum": "6ad120d555272286c1017d25165ab8bd74806f13fc85b258484ec7e4ce75458f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -163,7 +177,8 @@
       "registry_checksum": "6df92e0e9baae4dc82c7bad7715ca40c0a5c71539057bf2ea04a5c29c980410b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -174,7 +189,8 @@
       "registry_checksum": "bef38d45163c2f1dde094a7dfd33ccf595c92905c8f8f4fdc18d06fb1037718a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -185,7 +201,8 @@
       "registry_checksum": "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -196,7 +213,8 @@
       "registry_checksum": "3078c7629b62d3f0439517fa394996acacc5cbc91c5a20d8c658e77abd503a71",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -207,7 +225,8 @@
       "registry_checksum": "43e7eabd7bc4da18c621ff9b7b3c6709f373bc4894616cdc37a72d4cf98b5e88",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -218,7 +237,8 @@
       "registry_checksum": "710f1dd022ef4e93f8a438b4ba958de7f64308434fa6a87104481645cc30068b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -229,7 +249,8 @@
       "registry_checksum": "95832e849adfb21180ccb6826a99da14e5d266ae5c2e668e1602cf234f153797",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -240,7 +261,8 @@
       "registry_checksum": "34fb07aac3b9f547c7af8dc897dfe73c10847b6c71130c364bdd7891d979c816",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -251,7 +273,8 @@
       "registry_checksum": "8f1fe948ff07f4bd06c30984e69f5b4899c516a3ef74f34df92a2df2ab535495",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -262,7 +285,8 @@
       "registry_checksum": "776dfebd015e2d8732c684a2c71003674ccb49457b539b9e82151ba38e96dd7c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -273,7 +297,8 @@
       "registry_checksum": "8b6fd507454086c8edfd769ca6ada439193cdb209c7681712ef6275cccbfe5d8",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -284,7 +309,8 @@
       "registry_checksum": "ce2dc9ee5f88d11e0beb842c88b33c8a5cf0d1329c4b19494af42b07dbfe8896",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -295,7 +321,8 @@
       "registry_checksum": "0be9b34d99d395af800e996c5784f810f8400ccd64202f91859dc677825b5378",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -306,7 +333,8 @@
       "registry_checksum": "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -317,7 +345,8 @@
       "registry_checksum": "65c35e4b699c7e15ccbe7ee35c005e4fc0a278d22238a2857e6ce2dadeda1b06",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -328,7 +357,8 @@
       "registry_checksum": "45b4c992923b8e9b6bbf40cbc26a6e531c07c128d8baf2ec9ff67fddbfaf88b5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -339,7 +369,8 @@
       "registry_checksum": "ac78aa94ce13e432b332a4d1bf2eff167d3a2520188ee05b337180a42fd2e62e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -350,7 +381,8 @@
       "registry_checksum": "0c9ea0ac24bc397ab3c98583a3c9ba74fa56b09a4449bbe172b9b1ddb016027a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -361,7 +393,8 @@
       "registry_checksum": "be95d4a884358a21a199689323c29e9256b4a1b315e22f183d155422041d3a9a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -372,7 +405,8 @@
       "registry_checksum": "15b85f9c39137c3a891689859392b1bd49812121d0d61c9caf00d46ed5ce06ae",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -382,7 +416,8 @@
       "repository": "https://github.com/RustCrypto/utils",
       "registry_checksum": "59ed5838eebb26a2bb2e58f6d5b5316989ae9d08bab10e0e6d103e656d1b0280",
       "targets": [
-        "arm64"
+        "arm64",
+        "android-arm64"
       ]
     },
     {
@@ -392,7 +427,8 @@
       "repository": "https://github.com/RustCrypto/utils",
       "registry_checksum": "792875f53bfca91efff5671af88fdc4e2522c9f2252002f23045316c3aaaba4f",
       "targets": [
-        "arm64"
+        "arm64",
+        "android-arm64"
       ]
     },
     {
@@ -403,7 +439,8 @@
       "registry_checksum": "fd9ae8fcb3ea71b0b26338b4ffb13006bb175de8fd07921089a906ce7e5e6945",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -414,7 +451,8 @@
       "registry_checksum": "c20ddcb723ddbfd26159cd407e040dcfd3b07b1021a0d9548a8a63d3bdd47ddd",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -425,7 +463,8 @@
       "registry_checksum": "78c8292055d1c1df0cce5d180393dc8cce0abec0a7102adb6c7b1eef6016d60a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -436,7 +475,8 @@
       "registry_checksum": "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -447,7 +487,8 @@
       "registry_checksum": "25fab6889090c8133f3deb8f73ba3c65a7f456f66436fc012a1b1e272b1e103e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -458,7 +499,8 @@
       "registry_checksum": "3633a51a39c69ebbaa4feaa694bd83d241e4093901c84a0963b19d9bb3f0cf8f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -469,7 +511,8 @@
       "registry_checksum": "baaca1c4b237092596f64d571e9db6ce4109c4ef9742e27590f1709594461f21",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -480,7 +523,8 @@
       "registry_checksum": "46e5308b8efe0682b61acf9a49226e64aadfad52dfe9d6e21566550b0bc3ae13",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -491,7 +535,8 @@
       "registry_checksum": "6c9d0676e79dd3ef3a892be92b0f85c903a7a26b8ddd51f6af3eee884bfcdb57",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -502,7 +547,8 @@
       "registry_checksum": "4583a4551df46e2792f82ceeac45e850d2e2d5debba0b91f102385cda5b11f06",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -513,7 +559,8 @@
       "registry_checksum": "f0d7a944e61df464668c5f51f56cc667396a8821434273112948ea0b66e405d7",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -524,7 +571,8 @@
       "registry_checksum": "6a996a108feb8b427a6e12fcf6af4aa83409b79d72c15337d7741368131ee004",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -535,7 +583,8 @@
       "registry_checksum": "9e9de72ce2ad1f90dc62fa25f0f430ef85eb4b0d8fa0be4f30373bc40a21d28e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -546,7 +595,8 @@
       "registry_checksum": "916a94e407b54f9034d71dd748234cd1e516ced6284009906ae246f177eafe5a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -557,7 +607,8 @@
       "registry_checksum": "9ed9a281f7bc9b7576e61468ba615a66a5c8cfdff42420a70aa82701a3b1e292",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -568,7 +619,8 @@
       "registry_checksum": "f1dd6dbb5841937940781866fa1281a1ff7bd3bf827091440879f9994983d5c2",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -579,7 +631,8 @@
       "registry_checksum": "c6232dd377dcc64799954cbd3a9bb882e9cdc1308ccd87b1c098f1fb2eaf82a8",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -590,7 +643,8 @@
       "registry_checksum": "b31635845eb6b8be1cc614f7362b617641f5cac177e88da15cc759461c832d53",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -601,7 +655,8 @@
       "registry_checksum": "29fcf32e6c73d1079f83ab4d782de2d81620346a5f38c6237a86a22f8368980a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -612,7 +667,8 @@
       "registry_checksum": "6ebaa1a2bf1290ab3bfe5a7b771d050ebffab2711c19a81691c683a5144a25de",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -623,7 +679,8 @@
       "registry_checksum": "0e9c71c2167ca323c882b99918929403426e2373ea17242ff5653e0d5e1058be",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -634,7 +691,8 @@
       "registry_checksum": "900f37e7e18d74a2347389af6cd69e3a30d5cc9e697f40004865679aa75e9c7c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -645,7 +703,8 @@
       "registry_checksum": "89253175e704ab869b04f9db224d38630e0211a53841a79181deae0889e169f5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -656,7 +715,8 @@
       "registry_checksum": "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -667,7 +727,8 @@
       "registry_checksum": "e35d6e78f4cebb90e51d543db8fe41528851d6deeef6ef21ebd4bfdc1e784776",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -678,7 +739,8 @@
       "registry_checksum": "af9673d8203fcb076b19dfd17e38b3d4ae9f44959416ea532ce72415a6020365",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -689,7 +751,8 @@
       "registry_checksum": "a1f686ab92a9fb0eaf188f6c6c87b89490baa6fdb0db4544ba4dc47f7942489f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -700,7 +763,8 @@
       "registry_checksum": "626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -711,7 +775,8 @@
       "registry_checksum": "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -722,7 +787,8 @@
       "registry_checksum": "afa489199eaffb1211795df1c6236ce1ad0d41a6fa45250add73e3b02420f06e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -733,7 +799,8 @@
       "registry_checksum": "9a31d2a3fbaaeb2af2368bbdd904aa8e812d3c04a1ee10d3171f52d556e5d0a3",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -744,7 +811,8 @@
       "registry_checksum": "b1f9e3d69d39e4862ffed03ed071a76f9a13ba1d9109d355b0f0aa6b15e393c4",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -755,7 +823,8 @@
       "registry_checksum": "92d699e522242e69e3003b94ecc1f960f3a5e015aa7c5d7486e65ad01dd94f5e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -766,7 +835,8 @@
       "registry_checksum": "031b47cf1a3c6cc8bc2fc76cd437f521619387907d469316e7c0bc278f1f5432",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -777,7 +847,8 @@
       "registry_checksum": "53c0fa8157de1303bfffdaa1cc2a673bfffb60102f76b0ef4441659124373fed",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -788,7 +859,8 @@
       "registry_checksum": "9fb9654ba8355388abeb8dcb4fc62f511300867002afc858860463bdd9fe0c44",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -799,7 +871,8 @@
       "registry_checksum": "1944426bf7d03f1d14f708785e4b33efd750b36d48a157b836b3efc15ede8e1d",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -810,7 +883,8 @@
       "registry_checksum": "cd417de3d1d015fc3bfd2b1ea46dfc7bab72ef86f1cc7cc9c78e728b34a6d1fd",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -821,7 +895,8 @@
       "registry_checksum": "0d50a92467f8ba5dd6e3ee5d4bd04d73ab2e4e1c44474a0674821dfce14b79bc",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -832,7 +907,8 @@
       "registry_checksum": "85649ca51fd72272d7821adaf274ad91c288277713d9c18820d8499a7ff69e9a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -843,7 +919,8 @@
       "registry_checksum": "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -854,7 +931,8 @@
       "registry_checksum": "899def5c37c4fd7b2664648c28120ecec138e4d395b459e5ca34f9cce2dd77fd",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -865,7 +943,8 @@
       "registry_checksum": "5f75376cdd048a779756122d303fbc591883b726d51683b0d6f681990d188f3f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -876,7 +955,8 @@
       "registry_checksum": "2eecf2d5dc9b66b732b97707a0210906b1d30523eb773193ab777c0c84b3e8d5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -887,7 +967,8 @@
       "registry_checksum": "7fd1a1c7a5206c5b7a3f5a0d7ccd3ff85d0c8f5133d62a02680255b0004af5f4",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -898,7 +979,8 @@
       "registry_checksum": "735eaa21a6a5ffb2e84362faaeb90c05ba8e19797ca30428478cb6ea3a4921bc",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -909,7 +991,8 @@
       "registry_checksum": "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -920,7 +1003,8 @@
       "registry_checksum": "4aaa26c720c68b866f2c96ef5c1264b3e6f473fe5d4ce61cd44bbe913e553018",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -931,7 +1015,8 @@
       "registry_checksum": "6303bc9732ae41b04cb554b844a762b4115a61bfaa81e3e83050991eeb56863f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -942,7 +1027,8 @@
       "registry_checksum": "bddab54b28b8a2c2c8b5c976a5a325b3f166910cf5b0f64f0a415e9317072a89",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -953,7 +1039,8 @@
       "registry_checksum": "fe090a42a0d3140fed8c63263ed1fecc02422cb2f4bfe55cd8de2de1b8e105dd",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -964,7 +1051,8 @@
       "registry_checksum": "25d29b57c17c6528d0dc4c2141cfa2d08200465acb537a3909c8b9b8a4a984c0",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -975,7 +1063,8 @@
       "registry_checksum": "404a3b8c486f205c87fe7f23ab6894d84a4ad76d6e4671ae1981ba7def87c599",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -986,7 +1075,8 @@
       "registry_checksum": "20f0088bfb7441f7a37fa0c9e20cb1e9cba1cac6b9ce8cd2a6dc44294f8e8cbc",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -997,7 +1087,8 @@
       "registry_checksum": "2ea83d991c56158f7cf898bf86436c1dfe7c07ee82fe88951f2695c9f37a379f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1008,7 +1099,8 @@
       "registry_checksum": "b98f29af82d02b163fe50161388350e743bb3107cc8e8c2f7314cb505faddfcf",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1019,7 +1111,8 @@
       "registry_checksum": "413099315636c588ee8f011190b329b971a09a8fae9d157e01dcae8379468514",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1030,7 +1123,8 @@
       "registry_checksum": "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1041,7 +1135,8 @@
       "registry_checksum": "cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1052,7 +1147,8 @@
       "registry_checksum": "85ab80394333c02fe689eaf900ab500fbd0c2213da414687ebf995a65d5a6104",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1063,7 +1159,8 @@
       "registry_checksum": "79f7d9f3c5adb32b20c91a75e49ba642d67cf8a0c3df7432e685f2bfefa14b78",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1074,7 +1171,8 @@
       "registry_checksum": "3a580c13f0ffc335ef42dd3f6b1a41b726051c5e1656d9a3aa6fddb3c5dfbbf9",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1085,7 +1183,8 @@
       "registry_checksum": "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1096,7 +1195,8 @@
       "registry_checksum": null,
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ],
       "source_revision": "3afeeed0eaf8e0d36cbf8d46964133c4bae3f087"
     },
@@ -1108,7 +1208,8 @@
       "registry_checksum": "90ac93c9768b8d587407881c98b0c3a5d3e3049daa73408ebe5bfb1ab1cb9c84",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1119,7 +1220,8 @@
       "registry_checksum": "28996985e93b439ec41d932c04b414f8cdfacc0d6b7e98814eee1fe68f1eceb8",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1130,7 +1232,8 @@
       "registry_checksum": "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1141,7 +1244,8 @@
       "registry_checksum": "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1152,7 +1256,8 @@
       "registry_checksum": "47d9d19d1d6efa0109d2f65ff4c85cddd50bd572e5a00127ab10987290bcefae",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1163,7 +1268,8 @@
       "registry_checksum": "dec4feeff6c7d75093278133a06e827d7af6d2bfe20b0f331f9d10338a5ec7ca",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1174,7 +1280,8 @@
       "registry_checksum": "458ace39169e4b83c4f77ae3d42d5d1d11c422feef590219a97c973d3b524557",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1185,7 +1292,8 @@
       "registry_checksum": "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1196,7 +1304,8 @@
       "registry_checksum": "69b6441f590336821bb897fb28fc622898ccceb1d6cea3fde5ea86b090c4de98",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1207,7 +1316,8 @@
       "registry_checksum": "bd76fb0fd6b2e4be62a73f8e0858ca97f81babcb1af322dcaca196f735f17f80",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1218,7 +1328,8 @@
       "registry_checksum": "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1229,7 +1340,8 @@
       "registry_checksum": "b63fbc4a50860e98e7b2aa7804ded1db5cbc3aff9193adaff57a6931bf7c4b4c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1240,7 +1352,8 @@
       "registry_checksum": "2cdc282e00476816b4c0672d24e3cbf09caf9fef4916d8910fd9ffcefaebdc0b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1251,7 +1364,8 @@
       "registry_checksum": "a53d79ba8304ac1c4f9eb3b9d281f21f7be9d4626f72ce7df4ad8fbde4f38a74",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1262,7 +1376,8 @@
       "registry_checksum": "5a7d5f7076603ebc68de2dc6a650ec331a062a13abaa346975be747bbfa4b789",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1273,7 +1388,8 @@
       "registry_checksum": "c43bc72de2af4ccf9054523f29f90a5d5358c7fa55b10cbed92de2208ba71191",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1284,7 +1400,8 @@
       "registry_checksum": "743fb55ba31b18fb1ecef6bdc9aa2743314978ac084044301a7eee33fb99a20d",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1295,7 +1412,8 @@
       "registry_checksum": "521739c6d2bac4aa25192232afe6841231376b2b26d4d9fae5ecf8ca5772e441",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1306,7 +1424,8 @@
       "registry_checksum": "e4e98dc3b890f6c23a0f9d3d491a2823d0dea0fa656302a13dd225fa924112a8",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1317,7 +1436,8 @@
       "registry_checksum": "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1328,7 +1448,8 @@
       "registry_checksum": "9d36b1d6964c3ac92b7aea701057e02b6b91143d70d83b20abf75a231a3c0216",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1339,7 +1460,8 @@
       "registry_checksum": "9c19903c598813dba001b53beeae59bb77ad4892c5c1b9b3500ce4293a0d06c2",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1350,7 +1472,8 @@
       "registry_checksum": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1361,7 +1484,8 @@
       "registry_checksum": "87951d615e539b79093477ecd12fd25e8870d41a7f842dfb76bbda747f971117",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1372,7 +1496,8 @@
       "registry_checksum": "d2c9239b2dbc807adbbe147e8cf72ea7450c3a0aabe62cb8e75ff4ec22e1f72a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1383,7 +1508,8 @@
       "registry_checksum": "d17b851e6b3e378ab4ecb07fa2ed23f4d15f075735f8fec9fa1e7bdce5f8301f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1394,7 +1520,8 @@
       "registry_checksum": "8e6634cd83c1e13e476d1ffefb06c9c070ec60c3f556cd6f5191fe495759dc08",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1405,7 +1532,8 @@
       "registry_checksum": "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1416,7 +1544,8 @@
       "registry_checksum": "35fb2e5f958ec131621fdd531e9fc186ed768cbe395337403ae56c17a74c68ec",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1427,7 +1556,8 @@
       "registry_checksum": "112d82ceb8c5bf524d9af484d4e4970c9fd5a0cc15ba14ad93dccd28873b0629",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1438,7 +1568,8 @@
       "registry_checksum": "a6305423e0e7738146434843d1694d621cce767262b2a86910beab705e4493d9",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1449,7 +1580,8 @@
       "registry_checksum": "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1460,7 +1592,8 @@
       "registry_checksum": "4b68e625464f8515cc815801b1e3d1c35508cb3075cac16826ef8d676db021e0",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1471,7 +1604,8 @@
       "registry_checksum": "be2bc80f5088f76b65da5dfde2630eb6162eb484b6dac3118e5ac67743623a77",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1482,7 +1616,8 @@
       "registry_checksum": "b55ef3db66d1c7f6b0c544fb1a3dcf31d39e72e6c1c8c7e8fe212cf03f1b9254",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1493,7 +1628,8 @@
       "registry_checksum": "d42e497d02f9d756f2cf03d21200a60287f0ad82d8a179c255c3a43314a46899",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1504,7 +1640,8 @@
       "registry_checksum": "4ecfbcdb82e815ca88758119a2fca5b5ff651e5dd3885eef35c88dcf713435c7",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1515,7 +1652,8 @@
       "registry_checksum": "f120c8d5021b34abd2f2ffd7ee96687cbcd6c54a3e68d86b6169f4a5cd480ffe",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1526,7 +1664,8 @@
       "registry_checksum": "6250dd7321adbe93d12b750aee0ced159fd13e77f625edcdf1cb6f83cd99f650",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1537,7 +1676,8 @@
       "registry_checksum": "451913da69c775a56034ea8d9003d27ee8948e12443eae7c038ba100a4f21cb7",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1548,7 +1688,8 @@
       "registry_checksum": "f0fa31d631f2b2cb2a544d0aa321ce847a94764d701ca2becc411138b93d49cd",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1559,7 +1700,8 @@
       "registry_checksum": "d83eb9bc6d8e5cf568e7a1101d60ee05e81ed50ea106026f3d18deeb046d7661",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1570,7 +1712,8 @@
       "registry_checksum": "4a6394b9e965e73d0a289ee54f589087e2c676aedf60885baf52c76b771e4958",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1581,7 +1724,8 @@
       "registry_checksum": "85eae3c4ed2f50dcfe72643da4befc30deadb458a9b590d720cde2f2b1e97da9",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1592,7 +1736,8 @@
       "registry_checksum": "c555a6e4eb7d4e158fcb028c835c3b8642206ddc279b5c6b202ef9a8bdb592f4",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1603,7 +1748,8 @@
       "registry_checksum": "5c9f42978c78a00e3d68f69fc03e57a234debae69da4020a4fb588fcdcd07b06",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1614,7 +1760,8 @@
       "registry_checksum": "98498feb02bb59e43915480cf71e8e2f2fa2e787c29705f563aab7b4a7916263",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1625,7 +1772,8 @@
       "registry_checksum": "26c301690eb006f320690710c034b16ae9951e083276b5c0adc6dce26be3d1ae",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1636,7 +1784,8 @@
       "registry_checksum": "1fbf4db142a473a8d80c26bbf18454ed458bf8d26c8219c331daecfdbd079001",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1647,7 +1796,8 @@
       "registry_checksum": "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1658,7 +1808,8 @@
       "registry_checksum": "e058c7de0b26af77780c769414d6257830bb240f3c38477dbc2c16e5f54d6d4c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1669,7 +1820,8 @@
       "registry_checksum": "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1680,7 +1832,8 @@
       "registry_checksum": "63b8176103e19a2643978565ca18b50549f6101881c443590420e4dc998a3c69",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1691,7 +1844,8 @@
       "registry_checksum": "ec0be4795e2f6a28069bec0b5ff3e2ac9bafc99e6a9a7dc3547996c5c816922c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1702,7 +1856,8 @@
       "registry_checksum": "b4a459cddafb3fe76b31fd8f1108007566c40301feb64dc7b54656eb7388172b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1713,7 +1868,8 @@
       "registry_checksum": "23e77fd77e0dea28b3011fd62d15445b7de7959333b0276d930e03be0f755699",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1724,7 +1880,8 @@
       "registry_checksum": "cfcb3a22ef46e85b45de6ee7e79d063319ebb6594faafcf1c225ea92ab6e9b92",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1735,7 +1892,8 @@
       "registry_checksum": "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1746,7 +1904,8 @@
       "registry_checksum": "94143f37725109f92c262ed2cf5e59bce7498c01bcc1502d7b9afe439a4e9f49",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1757,7 +1916,8 @@
       "registry_checksum": "d56d437c2f19203ce5f7122e507831de96f3d2d4d3be5af44a0b0a09d8a80e4d",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1768,7 +1928,8 @@
       "registry_checksum": "e891af845473308773346dc847b2c23ee78fe442e0472ac50e22a18a93d3ae5a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1779,7 +1940,8 @@
       "registry_checksum": "8a7852d02fc848982e0c167ef163aaff9cd91dc640ba85e263cb1ce46fae51cd",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1790,7 +1952,8 @@
       "registry_checksum": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1801,7 +1964,8 @@
       "registry_checksum": "a5d440709e79d88e51ac01c4b72fc6cb7314017bb7da9eeff678aa94c10e3ea8",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1812,7 +1976,8 @@
       "registry_checksum": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1823,7 +1988,8 @@
       "registry_checksum": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1834,7 +2000,8 @@
       "registry_checksum": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1845,7 +2012,8 @@
       "registry_checksum": "66cf8fedced2fcf12406bcb34223dffb92eaf34908ede12fed414c82b7f00b3e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1856,7 +2024,8 @@
       "registry_checksum": "aacc4cc499359472b4abe1bf11d0b12e688af9a805fa5e3016f9a386dc2d0214",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1867,7 +2036,8 @@
       "registry_checksum": "a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1878,7 +2048,8 @@
       "registry_checksum": "820083d430c52864bf834423fc988cbcf61685d6f9d22a765a64e3f6cfe3521c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1889,7 +2060,8 @@
       "registry_checksum": "bc9bad02c26382724b2d2692c6f179285e4b54eeecd7968f52a50059c3c11759",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1900,7 +2072,8 @@
       "registry_checksum": "e8688983a5d291cd2220e0f2823aa7b29a2c221ae7066b5815408ea3a3808a34",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1911,7 +2084,8 @@
       "registry_checksum": "28d567dcbaf0049cb8ac2608a76cd95ff9e4412e1899d389ee400918ca7537f5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1922,7 +2096,8 @@
       "registry_checksum": "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1932,7 +2107,8 @@
       "repository": "https://github.com/rusticstuff/simdutf8",
       "registry_checksum": "e3a9fe34e3e7a50316060351f37187a3f546bce95496156754b601a5fa71b76e",
       "targets": [
-        "arm64"
+        "arm64",
+        "android-arm64"
       ]
     },
     {
@@ -1943,7 +2119,8 @@
       "registry_checksum": "cec46f711611ccc34f2e73b2c8a1ae785dc993c84467a374c7f9f70cc30acfb5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1954,7 +2131,8 @@
       "registry_checksum": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1965,7 +2143,8 @@
       "registry_checksum": "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1976,7 +2155,8 @@
       "registry_checksum": "7a566a5c2d41f26425a6afec1ca8d9a8a8b590e83f119c4451d711e0ede6738c",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1987,7 +2167,8 @@
       "registry_checksum": "fc2e5c2f8ba644e0fe5c646f67a196fee6eca8eb686d853178d245ef20c15be0",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -1998,7 +2179,8 @@
       "registry_checksum": "3169c4d872f2cc5704351c7c519788cf5f46b73cc7c0b62adf7df73997a88aaf",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2009,7 +2191,8 @@
       "registry_checksum": "af1d916c85bd9e3b6c12001d9cda30e95133f7c13b853ed5c888270e481c1fbd",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2020,7 +2203,8 @@
       "registry_checksum": "4b2b297f25718f2d1f94e8ba8d652a52299d7a092adf577815c540a23668d2e0",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2031,7 +2215,8 @@
       "registry_checksum": "fc9dd1b1f22ddd30683f71704bc8364eb06eed185f0e6faecddfbf6e19b278c1",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2042,7 +2227,8 @@
       "registry_checksum": "2f000b7b84b79fa82cef0217569d61225050ccbe9766df1c5365b108ff99d71f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2053,7 +2239,8 @@
       "registry_checksum": "be2f845d8a879873b4e8fdaeeb695ea383ee29b95d0a1090916873223500a834",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2064,7 +2251,8 @@
       "registry_checksum": "6c82ecb6d3ec0fdcb95f7888314ae961077031c05fb6977ed0f27dab5433f17b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2075,7 +2263,8 @@
       "registry_checksum": "7ef958a98b9d5da290cfc78946e9f3e61e1e62a18db0d92cac0b83cc161491a9",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2086,7 +2275,8 @@
       "registry_checksum": "3a0219bd7d979d58245a4f41f695e1ac9f8befdffadd7f61f1bae9e39abc6620",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2097,7 +2287,8 @@
       "registry_checksum": "4e20b6d9616102a3b3359890dd1ecc76960e0e659549e74d8a14ee3b0a26c59d",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2108,7 +2299,8 @@
       "registry_checksum": "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2119,7 +2311,8 @@
       "registry_checksum": "a2eb9349b6444b326872e140eb1cf5e7c522154d69e7a0ffb0fb81c06b37543f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2130,7 +2323,8 @@
       "registry_checksum": "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2141,7 +2335,8 @@
       "registry_checksum": "5773a4c030a19d9bfaa090f49746ff35c75dfddfa700df7a5939d5e076a57039",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2152,7 +2347,8 @@
       "registry_checksum": "c91565e180aea25d9b80a910c546802526ffd0072d0b8974e3ebe59b686c9976",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2163,7 +2359,8 @@
       "registry_checksum": "4872dd6bb56bf5eac799e3e957aa1981086c3e613b27e0ac23b176054f7c57ed",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2174,7 +2371,8 @@
       "registry_checksum": "4c263845aa86881416849c1729a54c7f55164f8b96111dba59de46849e73a790",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2185,7 +2383,8 @@
       "registry_checksum": "8413fa754942ac16a73634c9dfd1500ed5c61430956b33728567f667fdd393ab",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2196,7 +2395,8 @@
       "registry_checksum": "4e89d716c01541ad3ebe7c91ce4c8d38a7cf266a3f7b2f090b108fb0cb031d95",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2207,7 +2407,8 @@
       "registry_checksum": "f025837c309cd69ffef572750b4a2257b59552c5399a5e49707cc5b1b85d1c73",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2218,7 +2419,8 @@
       "registry_checksum": "ea00cc4f79b7f6bb7ff87eddc065a1066f3a43fe1875979056672c9ef948c2af",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2229,7 +2431,8 @@
       "registry_checksum": "243739585d11f81daf8dac8d9f3d18cc7898f6c09a259675fc364b382c30e0a5",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2240,7 +2443,8 @@
       "registry_checksum": "2b4955c67c1ed3aa8ae8428d04ca8397fbef6a19b2b051e73b5da8b1435639cb",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2251,7 +2455,8 @@
       "registry_checksum": "c2d7c3df0e7d94efb68401d81906eae73c02b40d5ec1a141962c592d0f11a96f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2262,7 +2467,8 @@
       "registry_checksum": "36306ff42b9ffe6e5afc99d49e121e0bd62fe79b9db7b9681d48e29fa19e6b16",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2273,7 +2479,8 @@
       "registry_checksum": "ee27c85ab799a338446b68eec77abf42e1a6f1bb490656e121c6e27bfbab9f16",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2284,7 +2491,8 @@
       "registry_checksum": "72b64191b275b66ffe2469e8af2c1cfe3bafa67b529ead792a6d0160888b4237",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2295,7 +2503,8 @@
       "registry_checksum": "872831b642d1a07999a962a351ed35b955ea2cfc8f3862091e2a240a84f17297",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2306,7 +2515,8 @@
       "registry_checksum": "5a94fe7f87ab77057b1672484e386eb8645b0b9b59db4ee8caca9ee41997aef2",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2317,7 +2527,8 @@
       "registry_checksum": "901704edd0dfe137f1987838ee4f259e4e063c31371bdb423f7ae38ec6f77f02",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2328,7 +2539,8 @@
       "registry_checksum": "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2339,7 +2551,8 @@
       "registry_checksum": "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2350,7 +2563,8 @@
       "registry_checksum": "cdb87b95ec50ddfa440816d227a17b2ccbdda963a316a727fda0fc4334f7d134",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2361,7 +2575,8 @@
       "registry_checksum": "9e1c906769ad99c88eaa54e728060edef082f8e358ff32030cb7c7d315e81109",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2372,7 +2587,8 @@
       "registry_checksum": "7e689342a48d2ea927c87ea50cabf8594854bf940e9310208848d680d668ed85",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2383,7 +2599,8 @@
       "registry_checksum": "abc840c238154d58f9e86b2792261edfde565a17696e1cda1a449de27979801a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2394,7 +2611,8 @@
       "registry_checksum": "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2405,7 +2623,8 @@
       "registry_checksum": "ecb21a858e7bdbe77dd1bc4a733743458aa1264d26f127ee7de297c57de2af1e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2416,7 +2635,8 @@
       "registry_checksum": "78773a2a397f451582ce068015985c33193cf6dea8b74d2a639fe457b2f07b0e",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2427,7 +2647,8 @@
       "registry_checksum": "a3d06f0b082ba57c26b79407372e57cf2a1e28124f78e9479fe80322cf53420b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2438,7 +2659,8 @@
       "registry_checksum": "e464cf451ba96ebfc6f9b6542f17ee8b8956e33f1e40d9690624e59d7a7f8a4b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2449,7 +2671,8 @@
       "registry_checksum": "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2460,7 +2683,8 @@
       "registry_checksum": "a1bf18edb3c3149ac77584ae2b04ad490ff938f9acf35a61296cf105509fef64",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2471,7 +2695,8 @@
       "registry_checksum": "35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2482,7 +2707,8 @@
       "registry_checksum": "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2493,7 +2719,8 @@
       "registry_checksum": "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2504,7 +2731,8 @@
       "registry_checksum": "75cd3fb03d5288b3ba9a1ee103ac7e9cbb59f0b03d64f8ddfcc04dd42758a85d",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2515,7 +2743,8 @@
       "registry_checksum": "aa04c955db05429d464c74d495c1ee677e1866e783a4c3747f9c0cef7756cabf",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2526,7 +2755,8 @@
       "registry_checksum": "f4987bdc12753382e0bec4a65c50738ffaabc998b9cdd1f952fb5f39b0048a96",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2537,7 +2767,8 @@
       "registry_checksum": "f00cd2407bb42c0ef17be88d4cf020f5cceffd121665bac9b8b9493a369b3b1a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2548,7 +2779,8 @@
       "registry_checksum": "af3bd9d3e571c26fcce9d033b87ea5ab061b8d2ffe9b7a5675d810d68f03edf0",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2559,7 +2791,8 @@
       "registry_checksum": "3a3b425286980a367278453f3b6d28cdcb134b574e5a35824a6ff5eebad50bb6",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2570,7 +2803,8 @@
       "registry_checksum": "22fba122fa19a06b197404c06a270ca3f71336b6be37e3caacbb1f8060bd844b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2581,7 +2815,8 @@
       "registry_checksum": "0b928f33d975fc6ad9f86c8f283853ad26bdd5b10b7f1542aa2fa15e2289105a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2592,7 +2827,8 @@
       "registry_checksum": "72069c3113ab32ab29e5584db3c6ec55d416895e60715417b5b883a357c3e471",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2603,7 +2839,8 @@
       "registry_checksum": "795ca18b3fdb5e62bf982199278341ddcf7ebf7d32e25e212ad05d496e95f6fa",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2614,7 +2851,8 @@
       "registry_checksum": "3ad82d2a33cdc9674dc7465672f271e096168fcdbe0f799d9e6db8c5892679dc",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2625,18 +2863,20 @@
       "registry_checksum": "e7e8131a03190127fb2263afc72b322ecadae46b6ff8c6f399ff5d02f5559af6",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
       "name": "yajarvis-smb-library",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "license": "MIT",
       "repository": null,
       "registry_checksum": null,
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2647,7 +2887,8 @@
       "registry_checksum": "417ef3fcf6c300b7dbd25c85531a746931c02ad536f3cf4786ed1e88223340b3",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2658,7 +2899,8 @@
       "registry_checksum": "ec8ebde2db3681e8c9980cc27822030e68752690ddfa9473e739aeb4dbde6d71",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2669,7 +2911,8 @@
       "registry_checksum": "cba8a86aee14fc8cc6c208af60854b3d4ab7185a9a369a12c648faa2716ff42a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2680,7 +2923,8 @@
       "registry_checksum": "0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2691,7 +2935,8 @@
       "registry_checksum": "f75b4683f6c7f45248d4d64056a24298c6281e0993356d7d1b4a1a962ef10d4a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2702,7 +2947,8 @@
       "registry_checksum": "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2713,7 +2959,8 @@
       "registry_checksum": "3c50655cbb0fe3fc43170059e702f1ce5e19b84cec58dc87b037a09935c2f328",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2724,7 +2971,8 @@
       "registry_checksum": "4ea269c3bd32f0a32c321907a2ae912ba6f4649bb0fc764a15627e99a7095a3f",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2735,7 +2983,8 @@
       "registry_checksum": "f58a2799cfe9a1670c7ea8edbd52ef8edb93cb37a7f83bf31ba9e35d9dae6a40",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2746,7 +2995,8 @@
       "registry_checksum": "c3743ddbf47738d929cd1ae2e199d40d0162979dfe31aef8ae646d2bf00bf97a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2757,7 +3007,8 @@
       "registry_checksum": "7e4ed0bf7436019eef56a2c8f4a7a7b420b63852ef94040b93a82877682feb14",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2768,7 +3019,8 @@
       "registry_checksum": "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2779,7 +3031,8 @@
       "registry_checksum": "7a0c9618cb48dd637f299644aee840956c4e0a4c758e53740bed4f0a780c595a",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     },
     {
@@ -2790,7 +3043,8 @@
       "registry_checksum": "e39092388c778273591853da532df6a144145767ed5e4f7ab7c909e1bd59ca15",
       "targets": [
         "arm64",
-        "armv7"
+        "armv7",
+        "android-arm64"
       ]
     }
   ]

@@ -399,7 +399,7 @@ mod tests {
 }
 
 /// `mini1-pcm` on an Android Station takes mono: mix stereo S16_LE down.
-#[cfg(target_os = "android")]
+#[cfg(any(target_os = "android", test))]
 fn to_mono(stereo: &[u8]) -> Vec<u8> {
     stereo
         .chunks_exact(4)
@@ -409,4 +409,20 @@ fn to_mono(stereo: &[u8]) -> Vec<u8> {
             (((left + right) / 2) as i16).to_le_bytes()
         })
         .collect()
+}
+
+
+#[cfg(test)]
+mod android_pcm_tests {
+    use super::to_mono;
+
+    #[test]
+    fn mono_mix_preserves_length_and_sign_without_overflow() {
+        let frames: [(i16, i16); 4] = [(32767, 32767), (-32768, -32768), (1000, -1000), (2000, 1000)];
+        let input: Vec<u8> = frames.iter().flat_map(|(l,r)| l.to_le_bytes().into_iter().chain(r.to_le_bytes())).collect();
+        let mono = to_mono(&input);
+        let samples: Vec<i16> = mono.chunks_exact(2).map(|p| i16::from_le_bytes([p[0],p[1]])).collect();
+        assert_eq!(samples, [32767, -32768, 0, 1500]);
+        assert_eq!(mono.len(), input.len()/2);
+    }
 }

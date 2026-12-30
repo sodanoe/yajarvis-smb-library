@@ -1,4 +1,4 @@
-# YaJarvis SMB Library 0.1.8
+# YaJarvis SMB Library 0.1.9
 
 Независимый Rust-плагин для YaJarvis API 2 с правом music.pcm, ARM64 (aarch64) и ARMv7 (hard-float). Штатный YaJarvis 0.11.9 проверен на установку и запуск; ARM64 и ARMv7 проверены под QEMU, физическая ARMv7-станция не тестировалась. Минимальное объявленное ядро — 0.11.3, старые версии повторно не проверялись. Никаких автоматических изменений основного репозитория.
 
@@ -56,6 +56,11 @@
 ## Сборка
 Зафиксированы Cargo.lock и версия Rust 1.101.0; установите обе цели: `rustup target add aarch64-unknown-linux-musl armv7-unknown-linux-musleabihf`, затем `./build.sh`. Скрипт создаёт два статических архива и SHA256SUMS. Включённый адаптер jarvis-plugin-sdk взят из YaJarvis 0.11.7 (commit 3afeeed0eaf8e0d36cbf8d46964133c4bae3f087, MIT), без функциональной модификации. THIRD_PARTY_NOTICES.txt содержит версии и лицензии зависимостей.
 
+## Изменения 0.1.9
+
+- Экспериментальная сборка Android ARM64 для Яндекс Станции 1, вклад [Xandir150](https://github.com/sodanoe/yajarvis-smb-library/pull/1). Обычные Linux ARM64/ARMv7 по-прежнему используют ALSA.
+- Требуется совместимая Android-ветка ядра [YaJarvis PR #138](https://github.com/newfpv/YaJarvis/pull/138); физический запуск и звук на Станции 1 не проверялись.
+
 ## Изменения 0.1.8
 Усилено локальное сохранение кеша и обработка ошибок публикации индекса; добавлены обе архитектуры в сборку. Формат индекса, IDs, существующие настроенные пути/очередь и поведение воспроизведения сохраняются.
 
@@ -75,7 +80,7 @@ The plugin is developed with substantial AI assistance (OpenAI/Codex) and human 
 
 ## Станции на Android
 
-Для Яндекс Станции 1 на Android нужен отдельный пакет `jarvis-plugin-android-arm64.zip`: программа для Linux-станций на Android не подходит. Пакет собирается из готового `jarvis-plugin-arm64.zip`, нужен Android NDK r25 или новее:
+Для Яндекс Станции 1 на Android нужен отдельный пакет `jarvis-plugin-android-arm64.zip`: программа для Linux-станций на Android не подходит. Нужен Android NDK r25 или новее и Linux ARM64 ZIP **того же выпуска**, который служит проверкой исходного пакета. Android архив создаётся из текущего манифеста и явного набора исходных лицензионных файлов, не копированием произвольного ZIP. Сборка экспериментальна:
 
 ```sh
 sh scripts/android.sh путь/к/jarvis-plugin-arm64.zip

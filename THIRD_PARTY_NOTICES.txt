@@ -1,4 +1,4 @@
-THIRD PARTY NOTICES — Cargo.lock (ARM64/ARMv7 targets, license completeness staged)
+THIRD PARTY NOTICES — Cargo.lock (Linux ARM64/ARMv7 and experimental Android ARM64 targets, same locked dependency set)
 
 All external libraries retain their own licenses. Available dependency sources: https://crates.io/. YaJarvis SDK source revision: 3afeeed0eaf8e0d36cbf8d46964133c4bae3f087.
 

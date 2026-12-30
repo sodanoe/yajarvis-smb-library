@@ -15,3 +15,7 @@ Supplementary original license texts were collected from dependency `.cargo_vcs_
 - Rust 1.101.0 self-contained target runtime: compiler revision `4fe83d837d4fb63f0c49e9bf5c74ea07cb8ced25`, official toolchain `share/doc/rust/COPYRIGHT-library.html` included verbatim (contains Rust library and musl/various bundled component attribution).
 
 Source archives and dependency package identifiers are available through Cargo.lock and crates.io exact version downloads. No personal configuration, real media, credentials, user data or historic test logs are part of public source or release artifacts.
+
+## Community contribution in 0.1.9
+
+Android ARM64 support is based on PR #1 by Xandir150 (https://github.com/sodanoe/yajarvis-smb-library/pull/1). The linked upstream Android core proposal is separate and not merged at the time of this release preparation. Third-party license notices remain unchanged; the Android resolved package set is covered by the existing locked dependency inventory.
