@@ -296,16 +296,28 @@ impl Output {
             .to_owned();
         if self.dev.as_ref() != Some(&device) || self.pipe.is_none() {
             self.close_child(false).await;
-            let exe = if std::path::Path::new("/usr/bin/aplay").is_file() {
-                "/usr/bin/aplay"
-            } else {
-                "/opt/bin/aplay"
-            };
             // Only a fixed executable and structured arguments, no shell.
-            let mut child = Command::new(exe)
-                .args([
+            #[cfg(not(target_os = "android"))]
+            let mut command = {
+                let exe = if std::path::Path::new("/usr/bin/aplay").is_file() {
+                    "/usr/bin/aplay"
+                } else {
+                    "/opt/bin/aplay"
+                };
+                let mut command = Command::new(exe);
+                command.args([
                     "-q", "-D", &device, "-t", "raw", "-f", "S16_LE", "-r", "48000", "-c", "2",
-                ])
+                ]);
+                command
+            };
+            // Android has no aplay: the core installs mini1-pcm (mono S16_LE).
+            #[cfg(target_os = "android")]
+            let mut command = {
+                let mut command = Command::new("/data/opt/jarvisd/mini1-pcm");
+                command.arg("48000");
+                command
+            };
+            let mut child = command
                 .stdin(Stdio::piped())
                 .stdout(Stdio::null())
                 .stderr(Stdio::null())
@@ -316,6 +328,8 @@ impl Output {
             self.child = Some(child);
             self.dev = Some(device);
         }
+        #[cfg(target_os = "android")]
+        let pcm = to_mono(&pcm);
         let pipe = self.pipe.as_mut().ok_or("Нет аудиовыхода")?;
         tokio::time::timeout(HOST_TIMEOUT, pipe.write_all(&pcm))
             .await
@@ -382,4 +396,17 @@ mod tests {
             assert_eq!(bytes, 48000 * 4);
         }
     }
+}
+
+/// `mini1-pcm` on an Android Station takes mono: mix stereo S16_LE down.
+#[cfg(target_os = "android")]
+fn to_mono(stereo: &[u8]) -> Vec<u8> {
+    stereo
+        .chunks_exact(4)
+        .flat_map(|frame| {
+            let left = i16::from_le_bytes([frame[0], frame[1]]) as i32;
+            let right = i16::from_le_bytes([frame[2], frame[3]]) as i32;
+            (((left + right) / 2) as i16).to_le_bytes()
+        })
+        .collect()
 }
